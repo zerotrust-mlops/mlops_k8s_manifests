@@ -6,7 +6,7 @@
 
 Declarative Kubernetes manifests for supply-chain admission governance, kernel-level eBPF micro-segmentation, IRSA-authenticated ingestion workloads, and automated penetration testing on Amazon EKS.
 
-Part of the 3-repository GitOps architecture alongside [`devsecops-data-factory`](https://github.com/ahyahya1616/devsecops-data-factory) (Application & CI) and [`mlops_infrastructure`](https://github.com/ahyahya1616/mlops_infrastructure) (Terraform IaC).
+Part of the 3-repository GitOps architecture under the [**`zerotrust-mlops`**](https://github.com/zerotrust-mlops) organization alongside [`devsecops-data-factory`](https://github.com/zerotrust-mlops/devsecops-data-factory) (Application & CI) and [`mlops_infrastructure`](https://github.com/zerotrust-mlops/mlops_infrastructure) (Terraform IaC).
 
 ---
 
